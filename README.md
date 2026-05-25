@@ -15,4 +15,4 @@ Live Design
 https://www.figma.com/design/XsnXClzq9zXlCtaRPW9Ye5/Untitled?node-id=13-
 20&t=GHPoKG526E5wSbl7-1
 
-screenshots/ Screenshot 2023-03-21 112624.png
+screenshots/ 1. getstarted.png
