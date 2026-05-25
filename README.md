@@ -12,7 +12,5 @@ Tools Used
 - Figma
 
 Live Design
-https://www.figma.com/design/XsnXClzq9zXlCtaRPW9Ye5/Untitled?node-id=13-
-20&t=GHPoKG526E5wSbl7-1
+https://www.figma.com/design/XsnXClzq9zXlCtaRPW9Ye5/Untitled?node-id=13-20&t=GHPoKG526E5wSbl7-1
 
-screenshots/ 1. getstarted.png
